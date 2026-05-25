@@ -1,6 +1,6 @@
 # CS 1.6 ia chat Bot
 
-Bot que lee el chat de Counter-Strike 1.6 y responde automaticamente usando IA (Groq).
+ChatBot que lee el chat de Counter-Strike 1.6 y responde cada mensaje automaticamente usando IA (Groq).
 
 ---
 
